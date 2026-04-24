@@ -1,0 +1,6 @@
+opencv-python
+SpeechRecognition
+PyAudio
+pyttsx3
+websockets
+OpenAI
