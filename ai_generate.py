@@ -6,7 +6,7 @@ import pyaudio
 from dashscope.audio.qwen_omni import MultiModality, AudioFormat, OmniRealtimeCallback, OmniRealtimeConversation
 import dashscope
 
-dashscope.api_key = 'sk-159f7be346df4de1a129de91a58196ac'
+dashscope.api_key = ''
 url = 'wss://dashscope.aliyuncs.com/api-ws/v1/realtime'
 model = 'qwen3.5-omni-plus-realtime'
 voice = 'Angel'
